@@ -1,6 +1,6 @@
 🧠 Brain.Space Clone
 
-A modern front-end clone inspired by the futuristic design of brain.space.
+A modern front-end clone inspired by the futuristic design of the brain. space.
 This project includes smooth animations, scroll interactions, a cinematic hero section,
 and a multi-section layout built using pure HTML, CSS, and JavaScript.
 
@@ -42,6 +42,6 @@ Open With Live Server (VS Code Extension)
 
 📌 About
 
-This project recreates the clean, futuristic style of the real brain.space interface,
+This project recreates the clean, futuristic style of the real brain. space interface,
 showcasing scrolling UI, digital motion, and modern animated web layout.
 Perfect for practicing high-end front-end design & animation-based UI development.
